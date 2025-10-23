@@ -1,6 +1,16 @@
 /* Patternfly CSS places a "bg-login.jpg" as the background on this ".login-pf" class.
    This clashes with the "keycloak-bg.png' background defined on the body below.
    Therefore the Patternfly background must be set to none. */
+
+/* Define your color palette */
+:root {
+  --custom-primary-color: #F15946;    
+  --custom-secondary-color: #0C090D;  
+  --custom-accent-color: #F9C22E; 
+  --custom-light-color: #D7F9F1;
+}
+
+
 .login-pf {
     background: none;
 }
@@ -26,7 +36,7 @@ p.instruction {
 }
 
 .pf-c-button.pf-m-control {
-    border-color: rgba(230, 230, 230, 0.5);
+    border-color: var(--custom-accent-color);
 }
 
 h1#kc-page-title {
@@ -34,7 +44,7 @@ h1#kc-page-title {
 }
 
 #kc-locale ul {
-    background-color: var(--pf-global--BackgroundColor--100);
+    background-color: var(--custom-accent-color);
     display: none;
     top: 20px;
     min-width: 100px;
@@ -50,7 +60,7 @@ h1#kc-page-title {
 }
 
 #kc-locale-dropdown a {
-    color: var(--pf-global--Color--200);
+    color: var(--custom-primary-color);
     text-align: right;
     font-size: var(--pf-global--FontSize--sm);
 }
@@ -60,7 +70,7 @@ h1#kc-page-title {
     border: none;
     padding: 0;
     cursor: pointer;
-    color: var(--pf-global--Color--200);
+    color: var(--custom-primary-color);
     text-align: right;
     font-size: var(--pf-global--FontSize--sm);
 }
@@ -87,7 +97,7 @@ div.kc-logo-text {
     background-repeat: no-repeat;
     height: 63px;
     width: 300px;
-    margin: 0 auto;
+    margin: 0 auto; 
 }
 
 div.kc-logo-text span {
@@ -95,7 +105,7 @@ div.kc-logo-text span {
 }
 
 #kc-header {
-    color: #E98A15;
+    color: var(--custom-secondary-color);
     overflow: visible;
     white-space: nowrap;
 }
@@ -134,11 +144,11 @@ div.kc-logo-text span {
 }
 
 #kc-form-webauthn .select-auth-box-desc {
-    color: var(--pf-global--palette--black-600);
+    color: var(--custom-accent-color);
 }
 
 #kc-form-webauthn .select-auth-box-headline {
-    color: var(--pf-global--Color--300);
+    color: var(--custom-primary-color);
 }
 
 #kc-form-webauthn .select-auth-box-icon {
@@ -173,7 +183,7 @@ div.kc-logo-text span {
 #kc-info-wrapper {
     font-size: 13px;
     padding: 15px 35px;
-    background-color: #E98A15;
+    background-color: var(--custom-accent-color);
 }
 
 #kc-form-options span {
@@ -182,7 +192,7 @@ div.kc-logo-text span {
 
 #kc-form-options .checkbox {
     margin-top: 0;
-    color: #E98A15;
+    color: var(--custom-primary-color);
 }
 
 #kc-terms-text {
@@ -205,11 +215,11 @@ div.kc-logo-text span {
 .subtitle {
     text-align: right;
     margin-top: 30px;
-    color: #909090;
+    color: var(--custom-primary-color);
 }
 
 .required {
-    color: var(--pf-global--danger-color--200);
+    color: var(--custom-accent-color);
 }
 
 ol#kc-totp-settings {
@@ -227,8 +237,8 @@ ul#kc-totp-supported-apps {
 }
 
 #kc-totp-secret-key {
-    background-color: #fff;
-    color: #333333;
+    background-color: var(--custom-secondary-color);
+    color: var(--custom-secondary-color);
     font-size: 16px;
     padding: 10px 0;
 }
@@ -246,7 +256,7 @@ ul#kc-totp-supported-apps {
 }
 
 #kc-oauth ul li {
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    border-top: 1px solid var(--custom-primary-color);
     font-size: 12px;
     padding: 10px 0;
 }
@@ -283,7 +293,7 @@ ul#kc-totp-supported-apps {
 }
 
 .kc-social-gray {
-    color: var(--pf-global--Color--200);
+    color: var(--custom-secondary-color);
 }
 
 .kc-social-gray h2 {
@@ -291,7 +301,7 @@ ul#kc-totp-supported-apps {
 }
 
 .kc-social-item {
-    margin-bottom: var(--pf-global--spacer--sm);
+    margin-bottom: var(--custom-primary-color);
     font-size: 15px;
     text-align: center;
 }
@@ -334,7 +344,7 @@ ul#kc-totp-supported-apps {
     left:160%;
     background-color: black;
     visibility: hidden;
-    color: #fff;
+    color: var(--custom-primary-color);
 
     min-width:130px;
     text-align: center;
@@ -385,7 +395,7 @@ ul#kc-totp-supported-apps {
 @media (max-width: 767px) {
 
     .login-pf body {
-        background: white;
+        background: var(--custom-primary-color);
     }
 
     #kc-header {
@@ -399,7 +409,7 @@ ul#kc-totp-supported-apps {
         font-size: 16px;
         font-weight: bold;
         padding: 20px 60px 0 0;
-        color: #72767b;
+        color: var(--custom-primary-color);
         letter-spacing: 0;
     }
 
@@ -415,7 +425,7 @@ ul#kc-totp-supported-apps {
     }
 
     #kc-info-wrapper {
-        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        border-top: 1px solid var(--custom-accent-color);
         background-color: transparent;
     }
 
@@ -477,7 +487,7 @@ ul#kc-totp-supported-apps {
 }
 
 .select-auth-box-parent{
-    border-top: 1px solid var(--pf-global--palette--black-200);
+    border-top: 1px solid var(--custom-secondary-color);
     padding-top: 1rem;
     padding-bottom: 1rem;
     cursor: pointer;
@@ -490,7 +500,7 @@ ul#kc-totp-supported-apps {
 }
 
 .select-auth-box-parent:hover{
-    background-color: #f7f8f8;
+    background-color: var(--custom-accent-color);
 }
 
 .select-auth-container {
@@ -499,7 +509,7 @@ ul#kc-totp-supported-apps {
 
 .select-auth-box-headline {
     font-size: var(--pf-global--FontSize--md);
-    color: var(--pf-global--primary-color--100);
+    color: var(--custom-primary-color);
     font-weight: bold;
 }
 
@@ -519,7 +529,7 @@ ul#kc-totp-supported-apps {
     padding: 0 20px;
     max-width: 500px;
     border-top: 4px solid;
-    border-color: #f7f8f8;
+    border-color: var(--custom-accent-color);
 }
 
 /*phone*/
@@ -545,7 +555,7 @@ ul#kc-totp-supported-apps {
 
 .login-pf-page .login-pf-signup {
     font-size: 15px;
-    color: #72767b;
+    color: var(--custom-accent-color);
 }
 #kc-content-wrapper .row {
     margin-left: 0;
@@ -562,7 +572,7 @@ ul#kc-totp-supported-apps {
 }
 
 .login-pf-page .list-view-pf .list-group-item {
-    border-bottom: 1px solid #ededed;
+    border-bottom: 1px solid var(--custom-accent-color);
 }
 
 .login-pf-page .list-view-pf-description {
@@ -596,14 +606,14 @@ ul#kc-totp-supported-apps {
     columns: 2;
     margin: 16px 0;
     padding: 16px 16px 8px 16px;
-    border: 1px solid #D2D2D2;
+    border: 1px solid var(--custom-primary-color);
 }
 .kc-recovery-codes-list li {
     margin-bottom: 8px;
     font-size: 11px;
 }
 .kc-recovery-codes-list li span {
-    color: #6A6E73;
+    color: var(--custom-accent-color);
     width: 16px;
     text-align: right;
     display: inline-block;
@@ -635,47 +645,61 @@ ul#kc-totp-supported-apps {
 /* Override primary button color (Sign In) */
 /* Primary button color */
 .pf-c-button.pf-m-primary {
-  background-color: #E67E22 !important;
-  border-color: #E67E22 !important;
+  background-color: var(--custom-primary-color) !important;
+  border-color: var(--custom-primary-color) !important;
+}
+
+.card-pf{
+    background: var(--custom-light-color);
 }
 
 /* Focus ring for form controls and buttons */
 .pf-c-button:focus,
 .pf-c-form-control:focus {
-  border-color: #E67E22 !important;
-  box-shadow: 0 0 0 3px rgba(230, 126, 34, 0.4) !important;
+  border-color: var(--custom-accent-color) !important;
+  box-shadow: 0 0 0 3px var(--custom-primary-color) !important;
 }
 
 /* Fallback outline color */
 *:focus-visible {
-  outline-color: #E67E22 !important;
+  outline-color: var(--custom-primary-color) !important;
 }
 
 /* Top border (blue strip) above the login card */
 .pf-c-login__main-header::before {
-  background-color: #E67E22 !important;
+  background-color: var(--custom-primary-color) !important;
 }
 
 /* Checked checkbox and radio states */
 .pf-c-check__input:checked + .pf-c-check__label::before {
-  background-color: #E67E22 !important;
-  border-color: #E67E22 !important;
+  background-color: var(--custom-accent-color) !important;
+  border-color: var(--custom-accent-color) !important;
 }
 
 /* Input border color on focus */
 .pf-c-form-control:focus {
-  border-color: #E67E22 !important;
+  border-color: var(--custom-accent-color) !important;
 }
 
 /* Link color overrides */
 a {
-  color: #E67E22 !important;
+  color: var(--custom-secondary-color) !important;
 }
 a:hover {
-  color: #cf711e !important;
+  color: var(--custom-secondary-color) !important;
 }
 
 /* Active tab border */
 .pf-c-tabs__link.pf-m-current {
-  border-bottom-color: #E67E22 !important;
+  border-bottom-color: var(--custom-accent-color) !important;
 }
+
+.required{
+    color: var(--custom-secondary-color) !important;
+}
+
+.login-pf-signup{
+     background: var(--custom-primary-color) !important;
+     color: var(--custom-secondary-color) !important;
+}
+
